@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Fraunces, Noto_Sans_Bengali } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -7,8 +6,6 @@ import StickyCartBar from "@/components/StickyCartBar";
 import { CartProvider } from "@/components/CartProvider";
 import { SITE } from "@/lib/site";
 
-const display = Fraunces({ subsets: ["latin"], variable: "--font-display", weight: ["600", "700", "900"], display: "swap" });
-const bangla = Noto_Sans_Bengali({ subsets: ["bengali", "latin"], variable: "--font-bangla", weight: ["400", "500", "700"], display: "swap" });
 
 export const metadata: Metadata = {
   title: { default: "Export - Clothing — Premium Men's Winter Wear | Moulvi Bazar, Sylhet", template: "%s | Export - Clothing" },
@@ -23,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="bn" className={`${display.variable} ${bangla.variable}`}>
+        <html lang="bn">
       <body>
         <CartProvider>
           <Navbar />
