@@ -48,7 +48,7 @@ export default function CollectionPage() {
       <div className="reveal mt-12 rounded-3xl bg-plum-900 p-8 text-center text-white">
         <h2 className="font-display text-2xl font-bold sm:text-3xl">Buy 3 Get 1 Free — Any 4 for only {fmt(1299)}</h2>
         <p className="mx-auto mt-2 max-w-xl text-white/75">Mix any 4 items from this collection to claim the offer. Delivery charge ৳150.</p>
-        <a href="/offer" className="mt-6 inline-block rounded-full bg-gold-400 px-7 py-3.5 font-bold text-plum-950 transition-all duration-300 hover:scale-105">See the Offer →</a>
+        <a href="/offer" className="btn-shine mt-6 inline-block rounded-full bg-gold-400 px-7 py-3.5 font-bold text-plum-950 transition-all duration-300 hover:scale-105 active:scale-[0.98]">See the Offer →</a>
       </div>
     </div>
   );
