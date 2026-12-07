@@ -8,8 +8,8 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const p = productBySlug(params.slug);
-  if (!p) return { title: "পণ্য পাওয়া যায়নি" };
-  return { title: `${p.name} — ${p.colour} | Export - Clothing`, description: `${p.nameBn} (${p.colour}) — ${p.collection}। ডেমো মূল্য ৳${p.price}। সাইজ S–XXXL। Moulvi Bazar, Sylhet।` };
+  if (!p) return { title: "Product Not Found" };
+  return { title: `${p.name} — ${p.colour} | Export - Clothing`, description: `${p.name} (${p.colour}) — ${p.collection}. Demo price ৳${p.price}. Sizes S–XXXL. Moulvi Bazar, Sylhet.` };
 }
 
 export default function ProductPage({ params }: { params: { slug: string } }) {
