@@ -85,7 +85,7 @@ export default function CheckoutPage() {
             </div>
           </div>
           {error && <p role="alert" className="mt-4 rounded-xl bg-red-50 px-4 py-3 text-sm font-bold text-red-600">{error}</p>}
-          <button type="submit" disabled={items.length === 0} className="mt-6 w-full rounded-full bg-gold-400 py-4 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-[1.01] hover:shadow-xl disabled:cursor-not-allowed disabled:opacity-40">
+          <button type="submit" disabled={items.length === 0} className="btn-shine mt-6 w-full rounded-full bg-gold-400 py-4 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-[1.01] hover:shadow-xl active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-40">
             {items.length === 0 ? "Cart is empty — add products first" : `Place Order — ${fmt(total)}`}
           </button>
           <p className="mt-3 text-center text-xs leading-relaxed text-ink-muted">
