@@ -39,6 +39,26 @@ body { @apply bg-ivory text-ink font-sans antialiased; }
   from { opacity: 0; transform: translateY(10px); }
   to { opacity: 1; transform: translateY(0); }
 }
+@keyframes slideUp {
+  from { transform: translateY(110%); }
+  to { transform: translateY(0); }
+}
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(-6deg); }
+  50% { transform: translateY(-7px) rotate(-6deg); }
+}
+@keyframes kenburns {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+@keyframes shineSweep {
+  0% { transform: translateX(-160%) skewX(-20deg); }
+  55%, 100% { transform: translateX(320%) skewX(-20deg); }
+}
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 10px 25px -10px rgba(212, 175, 55, .55); }
+  50% { box-shadow: 0 10px 38px -6px rgba(212, 175, 55, .9); }
+}
 
 /* Entrance motion: CSS keyframes only, content present in markup.
    Animations play once on load — nothing is hidden when JS is off,
@@ -66,6 +86,35 @@ body { @apply bg-ivory text-ink font-sans antialiased; }
 
 .floaty { animation: floaty 6s ease-in-out infinite; }
 
+/* Sticky cart bar slides up from the bottom when it appears. */
+.bar-enter { animation: slideUp .45s cubic-bezier(.22, 1, .36, 1) both; }
+
+/* Gentle bob for stickers/badges (keeps the -6deg tilt). */
+.bob { animation: bob 3.5s ease-in-out infinite; }
+
+/* Slow Ken Burns drift for the wide banner image. */
+.kenburns { animation: kenburns 14s ease-in-out infinite alternate; }
+
+/* Shine sweep on buttons: sweeps across on hover. .shine-auto sweeps
+   continuously every 4s so primary CTAs always feel alive. */
+.btn-shine { position: relative; overflow: hidden; isolation: isolate; }
+.btn-shine::after {
+  content: "";
+  position: absolute; top: 0; bottom: 0; width: 40%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .55), transparent);
+  transform: translateX(-160%) skewX(-20deg);
+  transition: transform .7s ease;
+  pointer-events: none;
+}
+.btn-shine:hover::after { transform: translateX(320%) skewX(-20deg); }
+.shine-auto::after { animation: shineSweep 4s ease-in-out infinite; }
+
+/* Slow gold glow pulse for the hero CTA. */
+.glow-pulse { animation: glowPulse 3s ease-in-out infinite; }
+
+/* Marquee pauses while the visitor hovers it. */
+.marquee-track:hover { animation-play-state: paused; }
+
 .text-gradient-anim {
   background: linear-gradient(90deg, #C9A227, #E3C766, #D4AF37, #C9A227);
   background-size: 200% auto;
@@ -75,8 +124,8 @@ body { @apply bg-ivory text-ink font-sans antialiased; }
   animation: gradientX 6s linear infinite;
 }
 
-.card-lift { transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s cubic-bezier(.22, 1, .36, 1), border-color .35s; }
-.card-lift:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -18px rgba(42, 10, 61, .35); }
+.card-lift { transition: transform .4s cubic-bezier(.22, 1, .36, 1), box-shadow .4s cubic-bezier(.22, 1, .36, 1), border-color .4s; }
+.card-lift:hover { transform: translateY(-8px); box-shadow: 0 24px 45px -18px rgba(42, 10, 61, .4); border-color: rgba(201, 162, 39, .65); }
 
 .btn-arrow svg { transition: transform .3s; }
 .btn-arrow:hover svg { transform: translateX(4px); }

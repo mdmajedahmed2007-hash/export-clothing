@@ -33,7 +33,7 @@ export default function Home() {
               Henleys, sweaters, hoodies and jackets — home delivery all over Bangladesh from Moulvi Bazar.
             </p>
             <div className="rise rise-4 mt-8 flex flex-wrap gap-3">
-              <Link href="/collection" className="btn-arrow rounded-full bg-gold-400 px-7 py-3.5 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl">
+              <Link href="/collection" className="btn-arrow btn-shine shine-auto glow-pulse rounded-full bg-gold-400 px-7 py-3.5 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-[0.98]">
                 Shop the Collection →
               </Link>
               <Link href="/offer" className="rounded-full border-2 border-white/40 px-7 py-3.5 text-base font-bold text-white transition-colors duration-300 hover:border-gold-400 hover:text-gold-300">
@@ -56,7 +56,7 @@ export default function Home() {
                 <p className="mt-1 text-sm text-white/80">{fmt(750)} <span className="rounded-full bg-white/20 px-2 py-0.5 text-[11px] font-bold">Demo Price</span></p>
               </div>
             </div>
-            <div className="absolute -left-2 top-6 rotate-[-6deg] rounded-xl bg-white px-4 py-2 text-sm font-bold text-plum-900 shadow-xl sm:-left-6">
+            <div className="bob absolute -left-2 top-6 rotate-[-6deg] rounded-xl bg-white px-4 py-2 text-sm font-bold text-plum-900 shadow-xl sm:-left-6">
               ✦ LIMITED STOCK
             </div>
           </div>
@@ -124,7 +124,7 @@ export default function Home() {
             <h2 className="mt-4 font-display text-4xl font-black leading-tight sm:text-5xl">Buy 3 Get 1 Free —<br />Any 4 for only <span className="text-gold-400">৳1,299</span></h2>
             <p className="mt-4 text-white/75">No need to pick the same design — choose any 4 items you like. Sizes S to XXXL. Delivery charge ৳150, home delivery all over Bangladesh.</p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/offer" className="rounded-full bg-gold-400 px-7 py-3.5 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl">Claim the Offer →</Link>
+              <Link href="/offer" className="btn-shine rounded-full bg-gold-400 px-7 py-3.5 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-xl active:scale-[0.98]">Claim the Offer →</Link>
               <Link href="/collection" className="rounded-full border-2 border-white/40 px-7 py-3.5 text-base font-bold text-white transition-colors duration-300 hover:border-gold-400 hover:text-gold-300">Shop the Collection</Link>
             </div>
           </div>
@@ -152,7 +152,7 @@ export default function Home() {
 
       {/* BANNER */}
       <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6">
-        <img src="/images/banner.jpg" alt="Crafted With Love — exportcloth.bd" width={2048} height={786} loading="lazy" className="w-full rounded-[2rem] object-cover shadow-md" />
+        <img src="/images/banner.jpg" alt="Crafted With Love — exportcloth.bd" width={2048} height={786} loading="lazy" className="kenburns w-full rounded-[2rem] object-cover shadow-md" />
       </section>
     </div>
   );
