@@ -11,7 +11,7 @@ export default function ProductCard({ p }: { p: Product }) {
           width={360}
           height={360}
           loading="lazy"
-          className="mx-auto aspect-square w-full max-w-[360px] object-cover transition-transform duration-500 group-hover:scale-105"
+          className="mx-auto aspect-square w-full max-w-[360px] object-cover transition-transform duration-700 ease-out group-hover:scale-110"
         />
       </Link>
       <div className="flex flex-1 flex-col p-4">
@@ -26,7 +26,7 @@ export default function ProductCard({ p }: { p: Product }) {
           </p>
           <span className="rounded-full bg-plum-900 px-3 py-1.5 text-xs font-bold text-white">Limited Stock</span>
         </div>
-        <Link href={`/product/${p.slug}`} className="mt-4 rounded-full border-2 border-plum-900 py-2.5 text-center text-sm font-bold text-plum-900 transition-all duration-300 hover:bg-plum-900 hover:text-white">View Details</Link>
+        <Link href={`/product/${p.slug}`} className="btn-shine mt-4 rounded-full border-2 border-plum-900 py-2.5 text-center text-sm font-bold text-plum-900 transition-all duration-300 hover:bg-plum-900 hover:text-white active:scale-[0.98]">View Details</Link>
       </div>
     </article>
   );

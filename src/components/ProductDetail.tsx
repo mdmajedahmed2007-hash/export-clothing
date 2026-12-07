@@ -36,7 +36,7 @@ export default function ProductDetail({ p, related }: { p: Product; related: Pro
       <div className="mt-6 grid gap-10 lg:grid-cols-2">
         <div className="page-enter">
           <div className="overflow-hidden rounded-[2rem] border border-plum-100 bg-plum-50 shadow-sm">
-            <img src={p.image} alt={`${p.name} — ${p.colour}`} width={p.hiRes ? 675 : 360} height={p.hiRes ? 900 : 360} className={`mx-auto w-full object-cover transition-transform duration-700 hover:scale-[1.03] ${p.hiRes ? "aspect-[3/4] max-w-[540px]" : "aspect-square max-w-[420px]"}`} />
+            <img src={p.image} alt={`${p.name} — ${p.colour}`} width={p.hiRes ? 675 : 360} height={p.hiRes ? 900 : 360} className={`mx-auto w-full object-cover transition-transform duration-700 hover:scale-[1.05] ${p.hiRes ? "aspect-[3/4] max-w-[540px]" : "aspect-square max-w-[420px]"}`} />
           </div>
           <p className="mt-3 text-center text-xs text-ink-muted">Photo: the shop&apos;s real product photo</p>
         </div>
@@ -93,10 +93,10 @@ export default function ProductDetail({ p, related }: { p: Product; related: Pro
           </div>
 
           <div className="mt-7 flex flex-col gap-3 sm:flex-row">
-            <button type="button" onClick={handleAdd} className="flex-1 rounded-full border-2 border-plum-900 py-4 text-base font-bold text-plum-900 transition-all duration-300 hover:scale-[1.01] hover:bg-plum-900 hover:text-white">
+            <button type="button" onClick={handleAdd} className="flex-1 rounded-full border-2 border-plum-900 py-4 text-base font-bold text-plum-900 transition-all duration-300 hover:scale-[1.01] hover:bg-plum-900 hover:text-white active:scale-[0.98]">
               {added ? "✓ Added to Cart" : "Add to Cart"}
             </button>
-            <button type="button" onClick={buyNow} className="flex-1 rounded-full bg-gold-400 py-4 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-xl">Buy Now →</button>
+            <button type="button" onClick={buyNow} className="btn-shine glow-pulse flex-1 rounded-full bg-gold-400 py-4 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-xl active:scale-[0.98]">Buy Now →</button>
           </div>
           {added && <p className="pop mt-3 text-sm font-bold text-green-700" role="status">Added to your cart. <Link href="/cart" className="underline">View Cart →</Link></p>}
 
