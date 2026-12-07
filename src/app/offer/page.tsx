@@ -78,7 +78,7 @@ export default function OfferPage() {
             </p>
             <p className="mt-1 font-display text-2xl font-black text-plum-900">Bundle: {fmt(BUNDLE.price)} <span className="text-sm font-normal text-ink-muted">+ delivery ৳150 = {fmt(BUNDLE.price + SITE.deliveryFee)}</span></p>
           </div>
-          <button type="button" onClick={addBundle} disabled={picked.length !== 4} className="rounded-full bg-gold-400 px-8 py-4 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-105 disabled:cursor-not-allowed disabled:opacity-40">
+          <button type="button" onClick={addBundle} disabled={picked.length !== 4} className="btn-shine rounded-full bg-gold-400 px-8 py-4 text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-105 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-40">
             {added ? "✓ Added to cart…" : "Add Bundle to Cart →"}
           </button>
         </div>
