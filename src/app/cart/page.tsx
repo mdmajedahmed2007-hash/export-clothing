@@ -41,7 +41,7 @@ export default function CartPage() {
           <>
             <p className="font-bold text-plum-900">🎉 Congratulations! Your cart has 4+ items.</p>
             <p className="mt-1 text-sm text-ink-soft">Apply the <strong>3+1 bundle offer</strong> at checkout — the cheapest item in every group of 4 will be free.</p>
-            <Link href="/checkout" className="mt-3 inline-block rounded-full bg-gold-400 px-6 py-2.5 text-sm font-bold text-plum-950 transition-all duration-300 hover:scale-105">Claim the Offer at Checkout →</Link>
+            <Link href="/checkout" className="btn-shine mt-3 inline-block rounded-full bg-gold-400 px-6 py-2.5 text-sm font-bold text-plum-950 transition-all duration-300 hover:scale-105 active:scale-95">Claim the Offer at Checkout →</Link>
           </>
         )}
       </div>
@@ -76,7 +76,7 @@ export default function CartPage() {
         </dl>
         <p className="mt-2 text-xs text-ink-muted">All prices are demo prices — real prices must be set before pitching.</p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-          <Link href="/checkout" className="flex-1 rounded-full bg-gold-400 py-4 text-center text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-xl">Checkout →</Link>
+          <Link href="/checkout" className="btn-shine flex-1 rounded-full bg-gold-400 py-4 text-center text-base font-bold text-plum-950 shadow-lg transition-all duration-300 hover:scale-[1.02] hover:shadow-xl active:scale-[0.98]">Checkout →</Link>
           <Link href="/collection" className="flex-1 rounded-full border-2 border-plum-900 py-4 text-center text-base font-bold text-plum-900 transition-colors duration-300 hover:bg-plum-900 hover:text-white">Shop More</Link>
         </div>
         <button type="button" onClick={clear} className="mt-4 w-full text-sm font-bold text-red-600 underline transition-colors hover:text-red-800">Clear Cart</button>
