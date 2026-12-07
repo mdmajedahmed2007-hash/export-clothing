@@ -13,7 +13,7 @@ const config: Config = {
         display: ["var(--font-display)", "Georgia", "serif"],
         sans: ["var(--font-bangla)", "system-ui", "sans-serif"],
       },
-      animation: { marquee: "marquee 30s linear infinite" },
+      animation: { marquee: "marquee 26s linear infinite" },
       keyframes: {
         marquee: { from: { transform: "translateX(0)" }, to: { transform: "translateX(-50%)" } },
       },
